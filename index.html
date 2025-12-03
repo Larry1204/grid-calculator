@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>calculator</title>
+    <style>
+      .box {
+        width: 300px;
+        height: 330px;
+        background-color: blue;
+        margin: auto;
+      }
+
+      input {
+        width: 260px;
+        height: 50px;
+        display: inline;
+        margin: 20px;
+      }
+
+      .larry {
+        display: grid;
+        margin-top: 10px;
+        gap: 10px;
+        margin: 20px;
+        grid-template-columns: repeat(4, 1fr);
+      }
+    </style>
+  </head>
+  <body>
+    <div>
+      <div class="box">
+        <p style="color: white; text-align: center">calculator</p>
+        <input type="text" placeholder="0" />
+        <div class="larry">
+          <button>AC</button>
+          <button>CE</button>
+          <button>%</button>
+          <button style="background-color: orange">+</button>
+          <button>7</button>
+          <button>8</button>
+          <button>9</button>
+          <button style="background-color: orange">x</button>
+          <button>4</button>
+          <button>5</button>
+          <button>6</button>
+          <button style="background-color: orange">-</button>
+          <button>1</button>
+          <button>2</button>
+          <button>3</button>
+          <button style="background-color: orange">+</button>
+          <button style="grid-column: span 2">0</button>
+          <button>.</button>
+          <button style="background-color: orange">=</button>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
